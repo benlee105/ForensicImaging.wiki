@@ -1,4 +1,4 @@
-# Disk Acquisition (No Forensics Tools)
+## Disk Acquisition (No Forensics Tools)
 | Command | Explanation |
 | --- | --- |
 | `lsblk` OR `sudo fdisk -l` | This is to obtain: <br> /dev/sdX or disk drive you want to image <br> And location of external storage disk to output image to |
