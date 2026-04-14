@@ -1,7 +1,7 @@
-## Triage Acquisition
+# Triage Acquisition
 Consider https://github.com/LETHAL-FORENSICS/macos-collector
   
-## Acquisition (No Forensics Tools)
+# Acquisition (No Forensics Tools)
 Launch Terminal in macOS then run the commands below
 | Command | Explanation |
 | --- | --- |
@@ -10,7 +10,7 @@ Launch Terminal in macOS then run the commands below
   
 Reference: https://www.cyberciti.biz/faq/how-to-create-disk-image-on-mac-os-x-with-dd-command/
   
-## Acquisition (With Forensics tools)
+# Acquisition (With Forensics tools)
 [Sumuri Recon ITR](https://sumuri.com/software/recon-itr/) or [Cellebrite Digital Collector](https://cellebrite.com/en/digital-collector/).  
   
 Follow your tool's instructions.
