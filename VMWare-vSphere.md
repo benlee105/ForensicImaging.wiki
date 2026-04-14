@@ -15,4 +15,5 @@
 
 # Reference
 1. [Steps from Broadcom on suspending Virtual Machine](https://knowledge.broadcom.com/external/article/326327/suspending-a-virtual-machine-on-esxesxi.html)
-2. [Volatility 3 background on .vmss, .vmsn and .vmem](https://github.com/volatilityfoundation/volatility3/issues/815)
+2. [VMDK folder location on ESXi](https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere-sdks-tools/8-0/virtual-disk-development-kit-programming-guide/virtual-disk-interfaces/vmdk-file-location.html)
+3. [Volatility 3 background on .vmss, .vmsn and .vmem](https://github.com/volatilityfoundation/volatility3/issues/815)
