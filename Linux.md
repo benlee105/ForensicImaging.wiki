@@ -3,3 +3,9 @@
 | --- | --- |
 | `lsblk` OR `sudo fdisk -l` | This is to obtain: <br> /dev/sdX or disk drive you want to image <br> And location of external storage disk to output image to |
 | `dd if=/dev/sdX of=/<external harddisk path>.<filename>.dd` | **if** is the /dev/sdX letter for disk drive you want to image <br> **of** is the external storage disk you want to output image to |
+
+## Triage Acquisition
+Work in progress
+
+## Memory Acquisition
+Work in progress
