@@ -1,6 +1,9 @@
 # Triage Acquisition
 Consider https://github.com/LETHAL-FORENSICS/macos-collector
   
+# Memory Acquisition (No tools)
+Work in progress.
+
 # Acquisition (No Forensics Tools)
 Launch Terminal in macOS then run the commands below
 | Command | Explanation |
