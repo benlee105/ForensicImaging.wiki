@@ -5,7 +5,8 @@
 | `dd if=/dev/sdX of=/<external harddisk path>.<filename>.dd` | **if** is the /dev/sdX letter for disk drive you want to image <br> **of** is the external storage disk you want to output image to |
 
 ## Triage Acquisition
-Work in progress
+Work in progress  
+https://www.magnetforensics.com/blog/linux-forensics-artifacts-every-investigator-should-know/
 
 ## Memory Acquisition
 Work in progress
